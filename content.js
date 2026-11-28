@@ -83,7 +83,7 @@ const profile = {
     honors: [
       ["National Second Prize", "National Undergraduate Electronic Design Contest"],
       ["National First Prize", "Lanqiao Cup · Microcontroller event"],
-      ["Provincial First Prize", "Lanqiao Cup · Microcontroller event"]
+      ["Provincial First Prize (1st Place in the Heilongjiang Division)", "Lanqiao Cup · Microcontroller event"]
     ]
   },
   "zh-CN": {
@@ -166,7 +166,7 @@ const profile = {
     honors: [
       ["国家二等奖", "全国大学生电子设计竞赛"],
       ["国家一等奖", "蓝桥杯 · 单片机相关赛项"],
-      ["省级一等奖", "蓝桥杯 · 单片机相关赛项"]
+      ["黑龙江赛区一等奖（第 1 名）", "蓝桥杯 · 单片机相关赛项"]
     ]
   }
 };
