@@ -1,10 +1,12 @@
+**[访问学术主页 · Visit the live website](https://liu111111520.github.io/)**
+
 # 刘炎林的学术主页 / Yanlin Liu’s Academic Homepage
 
 原生 HTML、CSS 和 JavaScript 实现的双语静态站点。页面默认使用英文，标题栏可切换中文。
 
-## 本地预览
+## 本地预览（开发维护）
 
-直接用浏览器打开 `index.html`，或在项目根目录启动只监听本机的静态服务器。
+下载或克隆仓库后，在本地项目根目录启动静态服务器。
 
 ```powershell
 python -m http.server 8000 --bind 127.0.0.1
